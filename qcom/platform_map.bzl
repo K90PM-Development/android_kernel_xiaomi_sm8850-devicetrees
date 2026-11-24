@@ -152,6 +152,7 @@ _platform_map = {
             {"name": "byron-sm8850-overlay.dtbo"},
             {"name": "songyuan-sm8850-overlay.dtbo"},
             {"name": "athens-sm8850-overlay.dtbo"},
+            {"name": "nezha-sm8850-overlay.dtbo"},
         ],
         "binary_compatible_with": ["alor", "alor-interposer", "chora", "ravelin", "bourtzi"],
     },
@@ -159,6 +160,12 @@ _platform_map = {
         "dtb_list": _canoe_dtb_list,
         "dtbo_list": [
             {"name": "myron-sm8850-overlay.dtbo"},
+        ],
+    },
+    "nezha": {
+        "dtb_list": _canoe_dtb_list,
+        "dtbo_list": [
+            {"name": "nezha-sm8850-overlay.dtbo"},
         ],
     },
     "pudding": {
