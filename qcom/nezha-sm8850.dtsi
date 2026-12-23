@@ -4,6 +4,7 @@
 */
 
 #include "sm8850-xiaomi-common.dtsi"
+#include "nezha-tiantong.dtsi"
 #include "nezha-beidou-common.dtsi"
 
 &soc {
