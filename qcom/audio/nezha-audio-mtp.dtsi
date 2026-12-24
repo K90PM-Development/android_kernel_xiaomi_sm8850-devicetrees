@@ -100,6 +100,8 @@
 	qcom,cdc-micbias2-mv = <2750>;
 	qcom,cdc-micbias3-mv = <2750>;
 	qcom,cdc-micbias4-mv = <2750>;
+	audio_bob1-supply = <&BOB1>;
+	regulator-names = "audio_bob1";
 };
 
 &swr0 {
