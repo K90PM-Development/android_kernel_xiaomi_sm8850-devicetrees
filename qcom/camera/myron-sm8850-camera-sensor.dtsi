@@ -451,7 +451,7 @@
 		regulator-min-microvolt = <1200000>;
 		regulator-max-microvolt = <1200000>;
 		regulator-enable-ramp-delay = <100>;
-		regulator-supply = <&L5M>;
+		vin-supply = <&L5M>;
 	};
 
 	cam_res_mgr: qcom,cam-res-mgr {
