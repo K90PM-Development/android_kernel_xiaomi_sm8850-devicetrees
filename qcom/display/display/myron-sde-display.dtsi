@@ -61,7 +61,7 @@
 };
 
 &sde_dsi {
-	qcom,dsi-default-panel = <&dsi_nt37801_amoled_fhd_plus_cmd>;
+	qcom,dsi-default-panel = <&dsi_p11u_42_0d_0a_dsc_cmd>;
 	vddd-supply = <&display_panel_vddd_p11u>;
 	vddio-supply = <&L12B>;
 	vci-supply = <&L13B>;
