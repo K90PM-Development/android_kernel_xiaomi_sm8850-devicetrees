@@ -743,7 +743,7 @@
 	pinctrl-names = "default";
 	pinctrl-0 = <&usb_dp_aux_en_ls_1p2_active>, <&usb_dp_aux_en_ls_1p8_active>,
 	            <&usb_dp_aux_cb_ls_1p2_active>, <&usb_dp_aux_cb_ls_1p8_active>;
-	maximum_speed = "super-speed";
+	maximum-speed = "super-speed";
 	host-force-gen1;
 };
 
