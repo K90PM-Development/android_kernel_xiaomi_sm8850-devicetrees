@@ -441,7 +441,8 @@
 		enable-active-high;
 		gpio = <&tlmm 113 0>;
 		pinctrl-names = "tele_avdd_active", "tele_avdd_suspend";
-		pinctrl-0 = <&cam_sensor_tele_active_avdd &cam_sensor_tele_suspend_avdd>;
+		pinctrl-0 = <&cam_sensor_tele_active_avdd>;
+		pinctrl-1 = <&cam_sensor_tele_suspend_avdd>;
 	};
 
 	regulator_1v2: regulator-1v2 {
