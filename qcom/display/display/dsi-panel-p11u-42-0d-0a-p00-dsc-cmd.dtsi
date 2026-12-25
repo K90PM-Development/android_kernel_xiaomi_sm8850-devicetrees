@@ -121,7 +121,7 @@
 				qcom,mdss-dsi-on-command-state = "dsi_lp_mode";
 			};
 			timing@wqhd_normal_90hz_index_02 {
-				#include "dsi-panel-p11u-42-0d-0a-dsc-cmd-common.dtsi"
+				#include "dsi-panel-p11u-42-0d-0a-p00-dsc-cmd-common.dtsi"
 				cell-index = <2>;
 				qcom,mdss-dsi-panel-framerate = <90>;
 				qcom,mdss-dsi-h-sync-skew = <0>;
